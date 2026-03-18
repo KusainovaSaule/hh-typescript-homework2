@@ -1,2 +1,3 @@
-"# TypeScript Homework 2" 
-"ê•Ë•≠®• §Æ¨†Ë≠•£Æ ß†§†≠®Ô ØÆ TypeScript (Á†·‚Ï 2)" 
+# TypeScript Homework 2"
+
+–†–µ—à–µ–Ω–∏–µ –¥–æ–º–∞—à–Ω–µ–≥–æ –∑–∞–¥–∞–Ω–∏—è –ø–æ TypeScript (—á–∞—Å—Ç—å 2)
